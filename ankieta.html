@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Dudzic Tymon">
+    <meta name="description" content="Strona o 7 cudach">
+    <meta name="keywords" content="7 cudow, cudy, koty">
+
+    <title>7 Cudów Świata</title>
+
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="media/photos/logo.png">
+</head>
+
+<body>
+    <header>
+        <a href="index.html"><img src="media/photos/logo.png" alt="Logo strony" id="logo"></a>
+    </header>
+    <nav id="main-nav">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="menu-links">
+            ☰
+        </button>
+
+        <div id="menu-links">
+            <a href="index.html">Strona główna</a>
+            <a href="chichen-itza.html">Chichen Itza</a>
+            <a href="chrystus-rio.html">Chrystus Rio de Janeiro</a>
+            <a href="koloseum.html">Koloseum</a>
+            <a href="macchu-picchu.html">Macchu Picchu</a>
+            <a href="petra.html">Petra</a>
+            <a href="taj-mahal.html">Taj Mahal</a>
+            <a href="wielki-mur-chinski.html">Wielki Mur Chiński</a>
+            <a href="ankieta.html">Ankieta</a>
+        </div>
+    </nav>
+    <main>
+        <h1>Ankieta</h1>
+        <form>
+            <fieldset>
+                <legend>Wielki Mur Chiński</legend>
+                <fieldset>
+                    <legend>1. Kto według legendy miał wznieść pierwszy "Wielki Mur"?</legend>
+                    <select name="wmc-1">
+                        <option value="">Wybierz odpowiedź</option>
+                        <option value="qin">Qin Shi Huang</option>
+                        <option value="han">Cesarz Wudi</option>
+                        <option value="ming">Cesarz Hongwu</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>2. Jaką rolę odegrał generał Meng Tian?</legend>
+                    <label><input type="radio" name="wmc-2" value="granica">Umacniał północną granicę Chin</label>
+                    <label><input type="radio" name="wmc-2" value="jedwabny-szlak">Założył Jedwabny Szlak</label>
+                </fieldset>
+                <fieldset>
+                    <legend>3. Dlaczego Hanowie rozbudowywali umocnienia w korytarzu Gansu?</legend>
+                    <input list="wmc-3o" name="wmc-3" placeholder="Wpisz lub wybierz odpowiedź">
+                    <datalist id="wmc-3o">
+                        <option value="Aby chronić strategiczną drogę na zachód">
+                        <option value="Aby zabezpieczyć kopalnie złota">
+                        <option value="Aby odgrodzić Chiny od morza">
+                    </datalist>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Przed jakim zagrożeniem Mingowie chcieli chronić granice?</legend>
+                    <label><input type="radio" name="wmc-4" value="mongolowie">
+                        Przed naciskiem ludów mongolskich</label><br>
+                    <label><input type="radio" name="wmc-4" value="rzymianie">
+                        Przed najazdami Rzymian</label><br>
+                    <label><input type="radio" name="wmc-4" value="japonia">
+                        Przed atakami wojsk japońskich w XV wieku</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>5. Jak wieże sygnalizacyjne ostrzegały przed nieprzyjaciółmi?</legend>
+                    <select name="wmc-5">
+                        <option value="">Wybierz odpowiedź</option>
+                        <option value="ogien-dym">W nocy używano ognia, a w dzień dymu</option>
+                        <option value="dzwony">Bito w dzwony rozmieszczone wzdłuż muru</option>
+                        <option value="lustra">Odbijano światło za pomocą luster</option>
+                    </select>
+                </fieldset>
+            </fieldset>
+            <fieldset>
+                <legend>Taj Mahal</legend>
+                <fieldset>
+                    <legend>1. W jakim mieście i kraju znajduje się Tadź Mahal?</legend>
+                    <select name="pytanie1">
+                        <option value="">Wybierz odpowiedź</option>
+                        <option value="agra-indie">Agra, Indie</option>
+                        <option value="delhi-indie">Delhi, Indie</option>
+                        <option value="lahore-pakistan">Lahore, Pakistan</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Dla kogo zbudowano Tadź Mahal?</legend>
+                    <label><input type="radio" name="pytanie2" value="mumtaz">
+                        Dla Mumtaz Mahal</label><br>
+                    <label><input type="radio" name="pytanie2" value="nur-jahan">
+                        Dla Nur Jahan</label><br>
+                    <label><input type="radio" name="pytanie2" value="jahanara">
+                        Dla Jahanary Begum</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Nad jaką rzeką leży Agra?</legend>
+                    <input list="odpowiedzi3" name="pytanie3" placeholder="Wpisz lub wybierz odpowiedź">
+                    <datalist id="odpowiedzi3">
+                        <option value="Jamuna">
+                        <option value="Ganges">
+                        <option value="Indus">
+                    </datalist>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Z jakiego materiału zbudowano głównie mauzoleum?</legend>
+                    <input type="text" name="pytanie " placeholder="Wpisz poprawną odpowiedź">
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>5. Kto był właściwym architektem Tadź Mahal według odnalezionych dokumentów?</legend>
+                    <select name="pytanie5">
+                        <option value="">Wybierz odpowiedź</option>
+                        <option value="lahori">Ustaz Ahmad Lahori</option>
+                        <option value="veroneo">Geronimo Veroneo</option>
+                        <option value="curzon">Lord George Curzon</option>
+                    </select>
+                </fieldset>
+            </fieldset>
+
+            <br>
+            <button type="reset">Zresetuj</button>
+            <button type="submit">Wyślij odpowiedzi</button>
+        </form>
+    </main>
+    <footer>Strona wykonana przez Tymona Dudzica z 2tb</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
