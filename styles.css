@@ -102,14 +102,14 @@ div.gallery {
     width: 90vw;
 }
 
-div.gallery-item {
+a.gallery-item {
     margin: 5px;
     border: 1px solid #fff;
     width: 180px;
     box-sizing: border-box;
 }
 
-div.gallery-item:hover {
+a.gallery-item:hover {
     background-color: green;
     color: white;
 }
@@ -125,17 +125,17 @@ div.gallery a:hover {
 }
 
 
-div.gallery-item:hover {
+a.gallery-item:hover {
     border: 2px solid white;
     color: white;
 }
 
-div.gallery-item img {
+a.gallery-item img {
     width: 100%;
     height: auto;
 }
 
-div.gallery-item div.desc {
+a.gallery-item div.desc {
     padding: 15px;
     text-align: center;
 }
