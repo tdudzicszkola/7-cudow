@@ -38,7 +38,9 @@
     </nav>
     <main>
         <h1>Taj Mahal</h1>
+        <img src="media/galeria-obrazki/taj-mahal1.jpg" alt="Obrazek przedstawiajacy Taj Mahal" id="galeria">
         <table class="dane-cudu">
+
             <tr>
                 <th>Zdjęcie</th>
                 <th>Położenie</th>
@@ -176,13 +178,22 @@
         </ul>
         <h2 id="źródła">Źródła</h2>
         <ul>
-            <li><a href="https://pl.wikipedia.org/wiki/Tad%C5%BA_Mahal" target="_blank">pl.wikipedia.org</a></li>
+            <li><a href="https://pl.wikipedia.org/wiki/Tad%C5%BA_Mahal" target="_blank">pl.wikipedia.org</a>[otwiera się w nowej karcie]</li>
             <li><a href="https://www.wakacje.pl/magazyn/tadz-mahal-wszystko-co-warto-wiedziec-7085135473797728a/#title-537275889667279146"
-                    target="_blank">www.wakacje.pl</a></li>
+                    target="_blank">www.wakacje.pl</a>[otwiera się w nowej karcie]</li>
         </ul>
     </main>
     <footer>Strona wykonana przez Tymona Dudzica z 2tb</footer>
     <script src="script.js"></script>
+    <script>
+        const obrazki = ["media/galeria-obrazki/taj-mahal1.jpg", "media/galeria-obrazki/taj-mahal2.jpg", "media/galeria-obrazki/taj-mahal3.jpg"];
+        let obecnyObrazek = 0;
+        function automatycznaGaleria() {
+            if (obecnyObrazek + 1 >= obrazki.length) obecnyObrazek = -1;
+            document.getElementById('galeria').src = obrazki[++obecnyObrazek];
+        }
+        setInterval(automatycznaGaleria, 2500);
+    </script>
 </body>
 
 </html>

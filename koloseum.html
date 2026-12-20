@@ -39,7 +39,9 @@
     <main>
         <h1>Koloseum</h1>
 
+        <img src="media/galeria-obrazki/koloseum1.jpg" alt="Obrazek przedstawiajacy Koloseum" id="galeria">
         <table class="dane-cudu">
+
             <tr>
                 <th>Zdjęcie</th>
                 <th>Miejscowość</th>
@@ -166,12 +168,21 @@
             obchody Drogi Krzyżowej (Via Crucis), którym przewodził sam papież.</p>
         <h2 id="zrodla">Źródła</h2>
         <ul>
-            <li><a href="https://pl.wikipedia.org/wiki/Koloseum" target="_blank">pl.wikipedia.org</a></li>
-            <li><a href="https://www.podrozepoeuropie.pl/koloseum-rzym/" target="_blank">www.podrozpoeuropie.pl</a></li>
+            <li><a href="https://pl.wikipedia.org/wiki/Koloseum" target="_blank">pl.wikipedia.org</a>[otwiera się w nowej karcie]</li>
+            <li><a href="https://www.podrozepoeuropie.pl/koloseum-rzym/" target="_blank">www.podrozpoeuropie.pl</a>[otwiera się w nowej karcie]</li>
         </ul>
     </main>
     <footer>Strona wykonana przez Tymona Dudzica z 2tb</footer>
     <script src="script.js"></script>
+    <script>
+        const obrazki = ["media/galeria-obrazki/koloseum1.jpg", "media/galeria-obrazki/koloseum2.jpg", "media/galeria-obrazki/koloseum3.jpg"];
+        let obecnyObrazek = 0;
+        function automatycznaGaleria() {
+            if (obecnyObrazek + 1 >= obrazki.length) obecnyObrazek = -1;
+            document.getElementById('galeria').src = obrazki[++obecnyObrazek];
+        }
+        setInterval(automatycznaGaleria, 2500);
+    </script>
 </body>
 
 </html>

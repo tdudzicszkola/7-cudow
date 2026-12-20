@@ -38,7 +38,9 @@
     </nav>
     <main>
         <h1>Wielki Mur Chiński</h1>
+        <img src="media/galeria-obrazki/mur-chinski1.jpg" alt="Obrazek przedstawiajacy Wielki Mur Chiński" id="galeria">
         <table class="dane-cudu">
+
             <tr>
                 <th>Zdjęcie</th>
                 <th>Położenie</th>
@@ -163,12 +165,21 @@
         <h2 id="źródła">Źródła</h2>
         <ul>
             <li><a href="https://pl.wikipedia.org/wiki/Wielki_Mur_Chi%C5%84ski" target="_blank">pl.wikipedia.org</a>
-            </li>
+            [otwiera się w nowej karcie]</li>
         </ul>
 
     </main>
     <footer>Strona wykonana przez Tymona Dudzica z 2tb</footer>
     <script src="script.js"></script>
+    <script>
+        const obrazki = ["media/galeria-obrazki/mur-chinski1.jpg", "media/galeria-obrazki/mur-chinski2.jpg", "media/galeria-obrazki/mur-chinski3.jpg"];
+        let obecnyObrazek = 0;
+        function automatycznaGaleria() {
+            if (obecnyObrazek + 1 >= obrazki.length) obecnyObrazek = -1;
+            document.getElementById('galeria').src = obrazki[++obecnyObrazek];
+        }
+        setInterval(automatycznaGaleria, 2500);
+    </script>
 </body>
 
 </html>
