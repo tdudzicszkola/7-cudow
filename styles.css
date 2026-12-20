@@ -109,6 +109,11 @@ div.gallery-item {
     box-sizing: border-box;
 }
 
+div.gallery-item:hover {
+    background-color: green;
+    color: white;
+}
+
 div.gallery a {
     color: green;
     text-decoration: none;
